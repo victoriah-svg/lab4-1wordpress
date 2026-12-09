@@ -3,10 +3,33 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="CSS/styles.css">
     <title>Startsida</title>
+    <link rel="stylesheet" href="CSS/styles.css" />
+     <script src="js/hamburger.js" defer></script>
   </head>
   <body>
+    <header class="site-header">
+       <button class="menu-toggle"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+        </button>
+
+        <span class="menu-label">Menu</span>
+      </button>
+      <nav id="mainnav" class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="ai.html">AI</a></li>
+        </ul>
+      </nav>
+    </header>
     <main>
       <section
         class="hero"
@@ -17,7 +40,7 @@
               rgba(20, 45, 43, 0.55),
               rgba(20, 45, 43, 0.05)
             ),
-            url('images/hero-image.jpg');
+            url(&quot;images/hero-image.jpg&quot;);
         "
       >
         <div class="hero-content">
