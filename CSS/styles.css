@@ -1,14 +1,14 @@
 
-/*-----header och meny------*/
+/*====================================
+  HEADER OCH MENY
+====================================*/
 
-
-/* HEADER */
 .site-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 22px 7%;
-  background: #f6ebdd;
+  background: #98472D;
   position: relative;
   z-index: 100;
 }
@@ -16,7 +16,7 @@
 /* HAMBURGER */
 .menu-toggle {
   display: none;
-  background: #35bdb7;
+  background: #FFFAF3;
   border: none;
   border-radius: 8px;
   padding: 10px;
@@ -27,7 +27,7 @@
   display: block;
   width: 24px;
   height: 3px;
-  background: #263f3b;
+  background: #263F3B;
   margin: 5px 0;
   border-radius: 3px;
 }
@@ -35,6 +35,8 @@
 /* MENU LABEL */
 .menu-label {
   display: none;
+  color: #FFFAF3;
+  font-weight: bold;
 }
 
 /* DESKTOP NAVIGATION */
@@ -49,7 +51,7 @@
 
 .main-nav a {
   text-decoration: none;
-  color: #263f3b;
+  color: #FFFAF3;
   font-size: 14px;
   font-weight: bold;
   text-transform: uppercase;
@@ -59,11 +61,15 @@
 
 .main-nav a:hover,
 .main-nav a.active {
-  color: #c66f4c;
+  color: #E7B77F;
 }
 
 
-/*-----hero-sektion------*/
+/*====================================
+  HERO-SEKTION
+  OFÖRÄNDRAD
+====================================*/
+
 .hero {
   position: relative;
   min-height: 680px;
@@ -143,8 +149,82 @@
   z-index: 2;
 }
 
-/* TABLET & MOBILE */
+
+/*====================================
+  UNDERSIDOR - ENDAST INNEHÅLL
+====================================*/
+
+.page-content {
+  background-color: #F6EBDD;
+  color: #263F3B;
+  padding: 60px 9%;
+  font-family: Arial, sans-serif;
+}
+
+/* HUVUDRUBRIK */
+.page-content h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  color: #263F3B;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+/* UNDERRUBRIKER */
+.page-content h2 {
+  color: #98472D;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+/* BRÖDTEXT */
+.page-content p {
+  color: #263F3B;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* INNEHÅLLSKORT */
+.page-content .content-card {
+  background-color: #FFFAF3;
+  border-radius: 18px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+/* ALTERNATIV SANDFÄRGAD SEKTION */
+.page-content .sand {
+  background-color: #E7B77F;
+}
+
+/* KNAPPAR */
+.page-content .page-button {
+  display: inline-block;
+  background-color: #98472D;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 15px 26px;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: 0.3s;
+  border: none;
+
+  box-shadow:
+    0 5px 14px rgba(120, 65, 42, 0.22),
+    0 2px 4px rgba(38, 63, 59, 0.10);
+}
+
+.page-content .page-button:hover {
+  background-color: #087F7A;
+  color: #FFFFFF;
+}
+
+
+/*====================================
+  TABLET OCH MOBIL - MENY
+====================================*/
+
 @media (max-width: 900px) {
+
   .site-header {
     padding: 18px 6%;
     justify-content: flex-start;
@@ -157,10 +237,6 @@
 
   .menu-label {
     display: inline;
-    margin-left: 10px;
-    color: #263f3b;
-    font-weight: bold;
-    margin-left: 0;
   }
 
   .main-nav {
@@ -169,7 +245,7 @@
     top: 100%;
     left: 6%;
     right: 6%;
-    background: #263f3b;
+     background: #FFFAF3;
     padding: 20px;
     border-radius: 12px;
   }
@@ -185,17 +261,26 @@
   }
 
   .main-nav a {
-    color: #f6ebdd;
+    color: #263F3B;
     font-size: 15px;
   }
 
   .main-nav a:hover,
   .main-nav a.active {
-    color: #f3c18d;
+    color: #98472D;
   }
 }
 
+
+/*====================================
+  MOBIL - UNDERSIDOR OCH HERO
+====================================*/
+
 @media (max-width: 600px) {
+
+  .page-content {
+    padding: 35px 7%;
+  }
 
   .hero {
     min-height: 620px;
@@ -218,6 +303,3 @@
   }
 
 }
-
-
-  
