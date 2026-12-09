@@ -1,22 +1,32 @@
 
 /*====================================
-  HEADER OCH MENY
+  HEADER OCH LOGOTYP
 ====================================*/
 
 .site-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 22px 7%;
+  padding: 15px 7%;
   background: #98472D;
   position: relative;
   z-index: 100;
 }
 
+/* LOGOTYP */
+
+.logo {
+  display: block;
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
 /* HAMBURGER */
+
 .menu-toggle {
   display: none;
-  background: #FFFAF3;
+  background: #98472D;
   border: none;
   border-radius: 8px;
   padding: 10px;
@@ -27,12 +37,13 @@
   display: block;
   width: 24px;
   height: 3px;
-  background: #263F3B;
+  background: #FFFAF3;
   margin: 5px 0;
   border-radius: 3px;
 }
 
 /* MENU LABEL */
+
 .menu-label {
   display: none;
   color: #FFFAF3;
@@ -40,6 +51,7 @@
 }
 
 /* DESKTOP NAVIGATION */
+
 .main-nav ul {
   display: flex;
   align-items: center;
@@ -59,10 +71,14 @@
   transition: 0.3s;
 }
 
-.main-nav a:hover,
-.main-nav a.active {
-  color: #E7B77F;
+.main-nav a:hover{
+     color: #E7B77F;
 }
+.main-nav a.active {
+ text-decoration: underline;
+}
+
+
 
 
 /*====================================
@@ -230,6 +246,16 @@
     justify-content: flex-start;
     gap: 10px;
   }
+
+  .logo {
+    width: 100px;
+    height: 100px;
+  }
+
+  .site-header > a {
+    margin-right: auto;
+  }
+
 
   .menu-toggle {
     display: block;
