@@ -22,7 +22,14 @@ main {
 
 footer {
   grid-row: 3;
-  padding: 20px;;
+  padding: 20px;
+  background-color: #087F7A;
+  color: #F6EBDD;
+  font-family: Arial, sans-serif;
+}
+
+footer a{
+    color: #F6EBDD;
 }
 
 .page-content {
