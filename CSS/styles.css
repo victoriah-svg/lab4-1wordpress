@@ -333,6 +333,42 @@ footer a {
     opacity: 0.7;
 }
 
+
+/*====================================
+  STARTSIDAN
+====================================*/
+
+/*-----Nyhetspuffar-----*/
+
+#news-puffs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px 0;
+}
+
+#news-puffs h2{
+    font-size: 1.6em;
+}
+
+#news-puffs article {
+    background-color: #FFFAF3;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+}
+
+#news-puffs article:hover {
+    box-shadow: none;
+}
+
+#news-puffs img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
 /*====================================
   NYHETSSIDA
 ====================================*/
@@ -371,7 +407,7 @@ footer a {
 
 
 /*====================================
-  TABLET OCH MOBIL - MENY
+  TABLET 
 ====================================*/
 
 @media (max-width: 900px) {
@@ -430,11 +466,20 @@ footer a {
     .main-nav a.active {
         color: #98472D;
     }
+
+    /*---Nyhetspuffar startsidan---*/
+    #news-puffs {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #news-puffs h2{
+    font-size: 1.3em;
+}
 }
 
 
 /*====================================
-  MOBIL - UNDERSIDOR OCH HERO
+  MOBIL 
 ====================================*/
 
 @media (max-width: 600px) {
@@ -473,5 +518,9 @@ footer a {
         justify-self: start;
     }
 
+     /*---Nyhetspuffar startsidan---*/
+    #news-puffs {
+        grid-template-columns: 1fr;
+    }
 
 }
