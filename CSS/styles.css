@@ -9,6 +9,19 @@ body {
     display: grid;
     grid-template-rows: auto 1fr auto;
     background-color: #F6EBDD;
+    font-family: Arial, sans-serif;
+
+}
+
+p {
+    line-height: 1.7em;
+    max-width: 70ch;
+}
+
+h1,
+h2,
+h3 {
+    max-width: 70ch;
 }
 
 header {
@@ -23,13 +36,13 @@ main {
 footer {
     grid-row: 3;
     padding: 20px;
-    background-color: #087F7A;
-    color: #F6EBDD;
+    background-color: #077570;
+    color: #D9ECE7;
     font-family: Arial, sans-serif;
 }
 
 footer a {
-    color: #F6EBDD;
+    color: #D9ECE7;
 }
 
 .page-content {
@@ -155,7 +168,7 @@ footer a {
     letter-spacing: 4px;
     margin-bottom: 25px;
     color: #f3c18d;
-    
+
 }
 
 .hero h1 {
@@ -188,7 +201,7 @@ footer a {
 }
 
 .hero-button:hover {
-    background: #35bdb7;
+    background: #077570;
 }
 
 .hero-bottom {
@@ -250,7 +263,31 @@ footer a {
     transition: box-shadow 0.2s ease-in-out;
 }
 
-.page-content .content-card:hover{
+.widget{
+    background-color: #077570;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 25px;
+    display: flow-root;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.2s ease-in-out;
+    width: fit-content;
+   
+    
+}
+
+.widget p, 
+.widget h2{
+    color: #D9ECE7;
+}
+
+
+
+.widget:hover{
+    box-shadow: none;
+}
+
+.page-content .content-card:hover {
     box-shadow: none;
 }
 
@@ -340,14 +377,25 @@ footer a {
   STARTSIDAN
 ====================================*/
 
+/*-----Välkomsttext-----*/
+
+
+
+.tagline {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #98472D;
+    font-style: italic;
+}
+
 /*-----Nyhetspuffar-----*/
 
-#news-puff-wrapper{
+#news-puff-wrapper {
     background-color: #F1E6D8;
     border-top: 1px solid #D8C6AE;
     border-bottom: 1px solid #D8C6AE;
     width: 100%;
-   /* max-width: 1200px;
+    /* max-width: 1200px;
     width: 100vw;
     margin-left: calc(50% - 50vw);
     box-sizing: border-box;
@@ -362,7 +410,7 @@ footer a {
     max-width: 1200px;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-    padding: 20px 10px;   
+    padding: 20px 10px;
 }
 
 #news-puffs h2 {
@@ -371,13 +419,13 @@ footer a {
     font-size: 2em;
     color: #98472D;
     text-transform: uppercase;
-    
+
 }
 
-#news-puffs h3{
+#news-puffs h3 {
     font-size: 1.5em;
     color: #98472D;
-    
+
 }
 
 #news-puffs article {
@@ -426,7 +474,7 @@ footer a {
     width: 200px;
     margin: 0 20px 15px 0;
     border-radius: 10px;
-    
+
 }
 
 .newsimg {
@@ -520,9 +568,9 @@ footer a {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    #news-puffs h3{
-    font-size: 1.3em;
-}
+    #news-puffs h3 {
+        font-size: 1.3em;
+    }
 }
 
 
@@ -566,7 +614,7 @@ footer a {
         justify-self: start;
     }
 
-     /*---Nyhetspuffar startsidan---*/
+    /*---Nyhetspuffar startsidan---*/
     #news-puffs {
         grid-template-columns: 1fr;
     }
