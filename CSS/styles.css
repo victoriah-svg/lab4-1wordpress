@@ -264,6 +264,8 @@ footer a {
     display: flow-root;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
     transition: box-shadow 0.2s ease-in-out;
+    max-width: 900px;
+    
 }
 
 .widget{
@@ -297,6 +299,12 @@ footer a {
 /* ALTERNATIV SANDFÄRGAD SEKTION */
 .page-content .sand {
     background-color: #E7B77F;
+}
+
+.page-content .sand h1,
+.page-content .sand h2, 
+.page-content .sand h3{
+    color: #263F3B;
 }
 
 /* KNAPPAR */
