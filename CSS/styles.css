@@ -127,7 +127,10 @@ footer a {
 }
 
 .main-nav a.active {
-    text-decoration: underline;
+    background-color: #D9ECE7;
+    color: #263F3B;
+    padding: 10px;
+    border-radius: 10px;
 }
 
 
@@ -561,6 +564,7 @@ footer a {
     .main-nav a:hover,
     .main-nav a.active {
         color: #98472D;
+        background-color: #F1E6D8;
     }
 
     /*---Nyhetspuffar startsidan---*/
