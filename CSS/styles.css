@@ -244,6 +244,12 @@ footer a {
     padding: 25px;
     margin-bottom: 25px;
     display: flow-root;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.page-content .content-card:hover{
+    box-shadow: none;
 }
 
 /* ALTERNATIV SANDFÄRGAD SEKTION */
@@ -353,7 +359,6 @@ footer a {
 
 .read-more {
     display: inline-block;
-    margin-top: 10px;
     font-weight: bold;
     text-decoration: underline;
     cursor: pointer;
