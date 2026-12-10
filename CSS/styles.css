@@ -362,12 +362,38 @@ footer a {
 #news-puffs article:hover {
     box-shadow: none;
 }
-
+/*
 #news-puffs img {
     width: 100%;
     object-fit: cover;
     border-radius: 10px;
 }
+*/
+
+
+#news-puffs .image-wrapper-newspuff {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+#news-puffs img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease-in-out;
+    border-radius: 10px;
+}
+
+#news-puffs img:hover {
+    transform: scale(1.15);
+}
+
+
+
+
 
 /*====================================
   NYHETSSIDA
