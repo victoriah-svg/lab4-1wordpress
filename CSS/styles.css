@@ -13,9 +13,14 @@ body {
 
 }
 
-p {
+p{
     line-height: 1.7em;
     max-width: 70ch;
+}
+
+li{
+    line-height: 1.8em;
+    max-width: 65ch;
 }
 
 h1,
@@ -975,6 +980,19 @@ footer a {
 
     .contact-form .page-button {
         width: 100%;
+    }
+
+    /*---Experience sidan---*/
+    .experience-card {
+        padding: 20px;
+    }
+
+    .experience-heading h2 {
+        font-size: 20px;
+    }
+
+    .experience-price {
+        font-size: 21px;
     }
 
 
