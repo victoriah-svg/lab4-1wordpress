@@ -9,7 +9,7 @@ Denna webbplats kommer sedan användas i efterkommande laboration för att skapa
 
 ## Publicerad webbplats
 
-**Webbadress:** https://islaadventures.netlify.app/ai
+**Webbadress:** https://islaadventures.netlify.app
 
 ## Tekniker
 
